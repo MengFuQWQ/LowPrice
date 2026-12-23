@@ -11,11 +11,11 @@
 
 ## 下载与安装
 
-[下载最新版 APK](https://github.com/FU-2024/LowPrice/releases/latest) · 支持 Android 8.0 及以上版本。
+[下载最新版 APK](https://github.com/MengFuQWQ/LowPrice/releases/latest) · 支持 Android 8.0 及以上版本。
 
 ## 项目贡献者
 
-- [MengFu](https://github.com/FU-2024) · 项目作者，负责功能设计、测试与维护
+- [MengFu](https://github.com/MengFuQWQ) · 项目作者，负责功能设计、测试与维护
 - DeepSeek · AI 开发助手
 - ChatGPT（Codex） · AI 开发助手，协助代码实现、问题修复与测试
 
