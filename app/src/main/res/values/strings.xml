@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Low Price</string>
+    <string name="share_hint">把商品链接分享到 Low Price，补充价格即可记录。</string>
+    <string name="cart_widget">购物车</string>
+    <string name="cart_shortcut">打开购物备忘录</string>
+    <string name="cart_count">购物车，%1$d 件待买</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lp_background">#FFFFFF</color>
+    <color name="lp_ink">#606266</color>
+    <color name="lp_champagne">#D6B69A</color>
+    <color name="lp_dot">#5F6165</color>
+    <color name="lp_icon_background">#FBF8F4</color>
+</resources>

@@ -1,0 +1,12 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp"
+    android:minHeight="40dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="1"
+    android:updatePeriodMillis="0"
+    android:resizeMode="horizontal"
+    android:initialLayout="@layout/cart_widget"
+    android:previewLayout="@layout/cart_widget"
+    android:previewImage="@drawable/cart_tile"
+    android:description="@string/cart_shortcut"
+    android:widgetCategory="home_screen" />
