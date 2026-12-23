@@ -15,7 +15,7 @@
 
 ## 项目贡献者
 
-- [FU-2024](https://github.com/FU-2024) · 项目作者，负责功能设计、测试与维护
+- [MengFu](https://github.com/FU-2024) · 项目作者，负责功能设计、测试与维护
 - DeepSeek · AI 开发助手
 - ChatGPT（Codex） · AI 开发助手，协助代码实现、问题修复与测试
 
